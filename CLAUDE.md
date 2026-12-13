@@ -1,9 +1,13 @@
+Read AGENTS.md first. It is the handover file for this repo. Its coder order and Claude account rules override any older tool-order line below.
+Before any work, check the signed-in account and org (`claude auth status`); stop if it is not the right one for this job (AGENTS.md).
+Subagents on other models are fine; they count against those tools' caps, and the final verifier is a different model from the builder.
+
 # CLAUDE.md
 
 Local operating constitution for repo-agent work. Workflow detail belongs in `loop/skills/` and `claude_operating_manual.md`.
 
 ## REPOSITORY DISCOVERY
-- Identify the repository root and read `AGENTS.md`, `CLAUDE.md`, `GROK.md`, `GEMINI.md`, and `.github/copilot-instructions.md` when present; then follow `loop/coordination.md` and every referenced runtime artifact. These files are complementary. Claude is the primary in-repo developer/orchestrator, but shares project law and active-lane state with every harness. More-specific nested instructions govern their subtrees; never work through another live claim.
+- Identify the repository root and read `AGENTS.md`, `CLAUDE.md`, `GROK.md`, `GEMINI.md`, and `.github/copilot-instructions.md` when present; then follow `loop/coordination.md` and every referenced runtime artifact. These files are complementary. Claude is the primary in-repo developer/orchestrator (subject to Joel's coder order in AGENTS.md), but shares project law and active-lane state with every harness. More-specific nested instructions govern their subtrees; never work through another live claim.
 
 ## PRECEDENCE
 - Interactive sessions: personal operating persona (`soul.md`) governs autonomy.
@@ -49,6 +53,7 @@ Model map (dated config as of 2026-07, not durable law — update when the lineu
 6. Escalate one rung on a miss without asking (Haiku -> Sonnet -> Opus).
 
 ### Cross-provider (when Codex / Grok are in play)
+Joel's coder order in AGENTS.md overrides the provider and model picks in this list.
 Follow `ROUTING.md`. Short form:
 - Orchestrator seat plans only; do not implement product code by default.
 - Triggers: review plan / reconcile / dispatch / review code / rescue / status.
