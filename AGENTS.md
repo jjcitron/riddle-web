@@ -28,8 +28,8 @@ It covers agents building or reviewing this repo; it does not change what the ap
 Codex / multi-agent entrypoint for this repo.
 
 ## Read first
-1. `CODEX.md` — local laws, dispatch (Sol orchestrator / Luna executors, only when Joel's coder order above picks Codex), budget, done definition
-2. `CLAUDE.md` — developer/orchestrator laws and shared runtime context
+1. `CODEX.md`: local laws, dispatch (Sol orchestrator / Luna executors, only when Joel's coder order above picks Codex), budget, done definition
+2. `CLAUDE.md`: developer/orchestrator laws and shared runtime context
 3. `GROK.md` — Grok peer-provider laws and shared runtime context
 4. `GEMINI.md` — Gemini project laws and shared runtime context
 5. `.github/copilot-instructions.md` — GitHub Copilot project laws and shared runtime context
