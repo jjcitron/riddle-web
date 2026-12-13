@@ -14,7 +14,7 @@ It covers agents building or reviewing this repo; it does not change what the ap
 - A tool that hits its cap or fails a job twice: move to the next one.
 - Daily cap: Claude, agy, Grok and Codex each use at most 14% of their own weekly limit per day. Check a tool's usage before dispatch, write a `usage` field into the job's task.json, and drop a capped tool for the rest of the day.
 - Claude may spawn subagents on other models for build and review steps. Those count against the other tools' own caps. The final verifier is always a different model from the builder.
-- Claude accounts: personal jobs run only on the personal Claude Max login and AiMG jobs only on the AiMG login. The personal one uses the same jcitron@aimediagroup.com email under Joel's personal org. They are separate logins, never switched back and forth.
+- Claude accounts: these jobs run only on Joel's personal Claude Max login, under Joel's personal org (it uses the same jcitron@aimediagroup.com email). Never switch logins back and forth.
 - Every Claude job first checks the signed-in account and org (`claude auth status`) and stops on a mismatch. Until the box has a personal login, personal Claude jobs run on the gaming PC.
 
 **Standing rules**
